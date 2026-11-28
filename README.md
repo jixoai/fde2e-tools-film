@@ -1,4 +1,8 @@
-# FDE2E Film
+# FDE2E Film（tools-film，内部代号）
+
+> **产品宇宙定位**（主仓 `.agents/docs/PRODUCT-UNIVERSE.md` §3/§4/§7）：Film 是**内部代号**；
+> 本仓是 **Void 的免费基础设施/参考资产**，不占 §2 产品席位。对外文案不再使用 Film 旧名；
+> Void 立项时独立新仓，按需引用/迁移本仓能力。
 
 纯 Web 在线剪辑工具——`film.tool.fde2e.com` 的源码仓。**based on [OpenFilm](https://github.com/openfilm/openfilm)（MIT）**，经破坏性转化为纯 Web 形态：
 
