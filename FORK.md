@@ -17,7 +17,7 @@
 
 ## 改名决策记录
 
-- 上游 MIT LICENSE 文本**原样保留**（© OpenFilm contributors 沿链）；本仓新增贡献归 FDE2E（昭智羽名(厦门)科技有限公司）。
+- 上游 MIT LICENSE 文本**原样保留**（© OpenFilm contributors 沿链）；本仓新增贡献归 FDE2E（词元科基座（漳浦县）科技有限公司）。
 - 上游 `THIRD_PARTY_NOTICES.md` **原样保留**于本仓根与 `packages/openfilm/`（沿链义务）。
 - 对外不使用 OpenFilm 商标名/logo 作为品牌（页面脚注 "based on OpenFilm" 指向本 fork 仓，不直跳上游）。
 - 破坏性改造清单随 openspec change `web-openfilm-editor` 演进（见主仓 openspec/changes/web-openfilm-editor）。
