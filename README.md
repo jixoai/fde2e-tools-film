@@ -8,7 +8,7 @@ ffmpeg CLI 渲染   ──▶ 浏览器内 encodeBackend（WebCodecs 主力 / ff
 studio server 文件面 ─▶ OPFS（零弹窗持久化）＋ FSA 存回（高级选配）
 ```
 
-由 FDE2E（昭智羽名(厦门)科技有限公司）维护；对外品牌 **FDE2E™**，不使用上游商标。
+由 FDE2E（(深圳)米薯科技有限公司）维护；对外品牌 **FDE2E™**，不使用上游商标。
 
 ## Fork 链
 
